@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Happy Birthday Tiddi 💖</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;1,400;1,500&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- SPLASH SCREEN -->
+    <div id="splashScreen" class="splash-screen">
+        <canvas id="petalCanvas"></canvas>
+        <div class="splash-overlay"></div>
+        <div class="splash-content">
+            <div class="fancy-birthday-text">
+                <span class="line1">Happy</span>
+                <span class="line2">Birthday</span>
+                <span class="line3">Non Chalant 💖</span>
+            </div>
+            <div class="tap-hint">
+                💖 tap anywhere to enter 💖
+            </div>
+        </div>
+    </div>
+
+    <!-- MUSIC -->
+    <audio id="bgMusic" loop preload="auto">
+        <source src="nastelbom-happy-birthday-469282.mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- MAIN WEBSITE -->
+    <main id="mainContent" class="main-content hidden">
+
+        <!-- HERO SECTION -->
+        <section class="hero">
+            <canvas id="heroPetalCanvas"></canvas>
+            <div class="hero-overlay"></div>
+            <div class="hero-content">
+                <h1 class="hero-title">Happy Birthday,<br><span class="hero-name">Non Chalant</span> 💖</h1>
+                <div class="hero-divider"></div>
+                <p class="hero-message">
+                    Today is all about you,<br>the most beautiful soul I know.
+                </p>
+            </div>
+            <div class="scroll-hint">↓ scroll down ↓</div>
+        </section>
+
+        <!-- LETTER SECTION -->
+        <section class="letter-section">
+            <div class="letter-container">
+                <div class="letter-icon">💌</div>
+                <h2>A Little Note For You</h2>
+                <div class="letter-content">
+                    <p>My dearest Non Chalant,</p>
+                    <p>On this special day, I want you to know how truly <span class="highlight">amazing</span> you are.
+                        Your kindness, your laughter, your beautiful heart — everything about you makes the world a
+                        brighter place.</p>
+                    <p>I'm so grateful to have you in my life. You're not just a friend; you're a blessing that keeps on
+                        giving.</p>
+                    <p>May your birthday be filled with <span class="highlight">endless joy</span>, beautiful surprises,
+                        and everything you've ever wished for.</p>
+                    <p class="signature">With love,<br>Your forever friend 💖</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- NOVEL LINES SECTION (NEW - Before Pictures) -->
+        <section class="novel-section">
+            <h2>📖 Your Favorite Novel Lines</h2>
+            <div class="novel-container">
+                <div class="novel-card">
+                    <div class="novel-icon">💭</div>
+                    <div class="novel-line">"Allah se dosti kar lo. Us se rona, us se mangna, us ke samnay apna dil khol
+                        kar rakh dena... Yeh dunya ki wahid dosti hai jo kabhi dhoka nahi deti."</div>
+                    <div class="novel-author">— Peer-e-Kamil — Salar Sikandar</div>
+                </div>
+
+                <div class="novel-card">
+                    <div class="novel-icon">🌹</div>
+                    <div class="novel-line">"Tum parda karti ho Haya? Chupne ke liye ya bachne ke liye? Kyunke jo chupte
+                        hain unhain dhoonda ja sakta hai, par jo bach jate hain unhain koi chhu nahi sakta."
+                    </div>
+                    <div class="novel-author">— Jannat Kay Pattay — Jihan Sikandar</div>
+                </div>
+
+                <div class="novel-card">
+                    <div class="novel-icon">✨</div>
+                    <div class="novel-line">"Mohabbat mein bismil (tadapna) naseeb walon ko milta hai. Agar dard mein
+                        sukoon na mile, toh samajh lena mohabbat mein abhi thodi kami baqi hai."</div>
+                    <div class="novel-author">— Bismil — Zaviyar</div>
+                </div>
+
+                <div class="novel-card">
+                    <div class="novel-icon">💫</div>
+                    <div class="novel-line">"Bakht ka rona woh rote hain jo koshish nahi karte. Jab tum apna sab kuch
+                        Allah par chor dete ho, toh woh tumhara bakht (kismat) aesa likhta hai ke dunya dekhti reh jati
+                        hai."
+                    </div>
+                    <div class="novel-author">— Bakht — Zaryab</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CAROUSEL SECTION (Pictures) -->
+        <section class="carousel-section">
+            <h2>Beautiful Memories</h2>
+            <div class="carousel-container">
+                <button class="carousel-btn prev" id="prevBtn">‹</button>
+                <div class="carousel-track-container">
+                    <div class="carousel-track" id="carouselTrack">
+                        <div class="carousel-slide">
+                            <img src="WhatsApp Image 2026-05-27 at 11.36.25 PM.jpeg" alt="Memory 1">
+                            <div class="slide-caption">✨ Beautiful moments ✨</div>
+                        </div>
+                        <div class="carousel-slide">
+                            <img src="WhatsApp Image 2026-05-27 at 11.36.26 PM.jpeg" alt="Memory 2">
+                            <div class="slide-caption">✨ Pure joy ✨</div>
+                        </div>
+                        <div class="carousel-slide">
+                            <img src="WhatsApp Image 2026-05-27 at 11.36.51 PM.jpeg" alt="Memory 3">
+                            <div class="slide-caption">✨ You shine bright ✨</div>
+                        </div>
+                        <div class="carousel-slide">
+                            <img src="WhatsApp Image 2026-05-27 at 11.36.52 PM (1).jpeg" alt="Memory 4">
+                            <div class="slide-caption">✨ So precious ✨</div>
+                        </div>
+                    </div>
+                </div>
+                <button class="carousel-btn next" id="nextBtn">›</button>
+            </div>
+            <div class="carousel-dots" id="carouselDots"></div>
+        </section>
+
+        <!-- WISHES SECTION -->
+        <section class="wishes-section">
+            <h2>My Wishes For You</h2>
+            <div class="wishes-grid">
+                <div class="wish-card">
+                    <div class="wish-icon">😊</div>
+                    <h3>Be Happy</h3>
+                    <p>May you always find reasons to smile, Non-Chalant.</p>
+                </div>
+                <div class="wish-card">
+                    <div class="wish-icon">🌈</div>
+                    <h3>Dream Big</h3>
+                    <p>May your dreams take you to amazing places.</p>
+                </div>
+                <div class="wish-card">
+                    <div class="wish-icon">🍀</div>
+                    <h3>Stay Blessed</h3>
+                    <p>May love and positivity surround you always.</p>
+                </div>
+                <div class="wish-card">
+                    <div class="wish-icon">⭐</div>
+                    <h3>Shine Bright</h3>
+                    <p>Keep shining — you're incredible inside and out.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- FOOTER -->
+        <footer class="footer">
+            <div class="footer-content">
+                <p>Happy Birthday once again, my dearest Non-Chalant!</p>
+                <p class="footer-small">Enjoy your special day to the fullest 💖</p>
+                <div class="made-with">Made with <span class="heart">❤️</span> Just for you</div>
+            </div>
+        </footer>
+    </main>
+
+    <script src="splash.js"></script>
+    <script src="main.js"></script>
+</body>
+
+</html>
